@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="planner">
+
+    <h1>🌱 Stay Consistent, Stay Strong</h1>
+
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Enter your task">
+        
+        <select id="daySelect">
+            <option value="yesterday">Yesterday</option>
+            <option value="today" selected>Today</option>
+            <option value="tomorrow">Tomorrow</option>
+        </select>
+
+        <button id="addTaskBtn">Add</button>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h2>Yesterday</h2>
+            <ul id="yesterdayList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Today</h2>
+            <ul id="todayList"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Tomorrow</h2>
+            <ul id="tomorrowList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
